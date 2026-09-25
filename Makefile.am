@@ -173,6 +173,7 @@ dist_tmux_SOURCES = \
 	hyperlinks.c \
 	input-keys.c \
 	input.c \
+	kitty.c \
 	job.c \
 	json.c \
 	key-bindings.c \
