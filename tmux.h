@@ -2089,7 +2089,7 @@ struct cmd_entry {
 };
 
 /* Status line. */
-#define STATUS_LINES_LIMIT 5
+#define STATUS_LINES_LIMIT 12
 struct status_line {
 	struct event		 timer;
 

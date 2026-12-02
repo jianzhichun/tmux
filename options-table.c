@@ -39,7 +39,8 @@ static const char *options_table_clock_mode_style_list[] = {
 	"12", "24", "12-with-seconds", "24-with-seconds", NULL
 };
 static const char *options_table_status_list[] = {
-	"off", "on", "2", "3", "4", "5", NULL
+	"off", "on", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12",
+	NULL
 };
 static const char *options_table_message_line_list[] = {
 	"0", "1", "2", "3", "4", NULL
